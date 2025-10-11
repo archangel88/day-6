@@ -104,7 +104,7 @@ h3 {
     animation: ava-bg 3s infinite alternate;
 }
 
-@media screen and (max-width: 978px) {
+@media screen and (max-width: 980px) {
     .hero {
         padding-top: 30px;
     }
